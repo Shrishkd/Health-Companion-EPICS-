@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 27%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    --primary: 195 92% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 155 65% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 195 85% 95%;
+    --accent-foreground: 195 92% 42%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 195 92% 42%;
+
+    --radius: 1rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(195, 92%, 42%), hsl(195, 92%, 52%));
+    --gradient-secondary: linear-gradient(135deg, hsl(155, 65%, 50%), hsl(155, 65%, 60%));
+    --gradient-hero: linear-gradient(180deg, hsl(210, 20%, 98%), hsl(195, 85%, 98%));
+    
+    --shadow-sm: 0 2px 8px hsl(195 92% 42% / 0.08);
+    --shadow-md: 0 4px 16px hsl(195 92% 42% / 0.12);
+    --shadow-lg: 0 8px 32px hsl(195 92% 42% / 0.16);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 215 28% 17%;
+    --foreground: 210 20% 98%;
+
+    --card: 215 25% 20%;
+    --card-foreground: 210 20% 98%;
+
+    --popover: 215 25% 20%;
+    --popover-foreground: 210 20% 98%;
+
+    --primary: 195 92% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 155 65% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 215 25% 23%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 195 50% 25%;
+    --accent-foreground: 195 92% 70%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 215 25% 27%;
+    --input: 215 25% 27%;
+    --ring: 195 92% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
