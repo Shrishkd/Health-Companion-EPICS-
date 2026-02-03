@@ -5,6 +5,7 @@ import { Card } from "@/components/ui/card";
 import { ArrowLeft, Send, AlertTriangle, Loader2 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
+import { Header } from "@/components/Header";
 
 interface Message {
   role: "user" | "assistant";
@@ -145,6 +146,7 @@ const Chat = () => {
 
   return (
     <div className="min-h-screen bg-gradient-hero">
+      <Header />
       <div className="container mx-auto px-4 py-6 max-w-4xl">
         <div className="flex items-center gap-4 mb-6">
           <Button

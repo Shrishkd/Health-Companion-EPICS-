@@ -6,6 +6,7 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { Header } from "@/components/Header";
 
 type MentalHealthType = "autism" | "adhd" | "anxiety" | "depression" | "bipolar" | "ptsd" | "anorexia";
 
@@ -259,6 +260,7 @@ const MentalHealth = () => {
 
   return (
     <div className="min-h-screen bg-gradient-hero py-12">
+      <Header />
       <div className="container mx-auto px-4 max-w-2xl">
         <div className="mb-6">
           <Button 
